@@ -1,22 +1,22 @@
 {
-  "build": "5530fe6ba9131843",
+  "build": "b4c6a4d312660d5c",
   "pyodide": "0.29.3",
   "packages": [
     "sqlite3",
     "ssl",
     "tzdata"
   ],
-  "django": "6.2.dev20261202175913",
+  "django": "6.2.dev20261207223313",
   "django_source": {
     "url": "https://github.com/django/django.git",
     "vcs_info": {
-      "commit_id": "5b0c26e7f6165433e212b27939e6e7940e0eb471",
+      "commit_id": "88a5954e4f3f97e2c19accc14a58ac1d9b2d9dfa",
       "requested_revision": "main",
       "vcs": "git"
     }
   },
   "dependencies": {
-    "django": "6.2.dev20261202175913",
+    "django": "6.2.dev20261207223313",
     "asgiref": "3.13.0",
     "sqlparse": "0.6.0",
     "docutils": "0.23"
