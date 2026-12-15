@@ -6,7 +6,7 @@ importScripts(`${BASE}runtime/xhr-shim.js`);
 self.XMLHttpRequest = self.XMLHttpRequestShim;
 importScripts(`${BASE}runtime/pyodide.js`, `${BASE}runtime/pyodide.asm.js`);
 
-const BUILD = '3c111207c2e4a60f';
+const BUILD = '273afc0f68e4e1b3';
 let runtime;
 let queue = Promise.resolve();
 
